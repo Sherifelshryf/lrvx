@@ -1165,6 +1165,11 @@
         {
           "group": "fee_schedule",
           "kind": "function",
+          "name": "lrvx_fee_schedule_current_tier_at"
+        },
+        {
+          "group": "fee_schedule",
+          "kind": "function",
           "name": "lrvx_fee_schedule_destroy"
         },
         {
@@ -10457,6 +10462,10 @@
         },
         {
           "kind": "c_import",
+          "name": "lrvx_fee_schedule_current_tier_at"
+        },
+        {
+          "kind": "c_import",
           "name": "lrvx_fee_schedule_destroy"
         },
         {
@@ -15452,6 +15461,11 @@
         },
         {
           "kind": "method",
+          "name": "rollingNotional30dAt",
+          "parent": "Account"
+        },
+        {
+          "kind": "method",
           "name": "rollingNotionalBySymbol30d",
           "parent": "Account"
         },
@@ -16557,6 +16571,11 @@
         },
         {
           "kind": "method",
+          "name": "reset",
+          "parent": "BinCountAggregator"
+        },
+        {
+          "kind": "method",
           "name": "result",
           "parent": "BinCountAggregator"
         },
@@ -17128,6 +17147,11 @@
         {
           "kind": "method",
           "name": "onEvent",
+          "parent": "BookSnapshotBinAggregator"
+        },
+        {
+          "kind": "method",
+          "name": "reset",
           "parent": "BookSnapshotBinAggregator"
         },
         {
@@ -18987,6 +19011,11 @@
         },
         {
           "kind": "method",
+          "name": "reset",
+          "parent": "EventTypeStatsAggregator"
+        },
+        {
+          "kind": "method",
           "name": "result",
           "parent": "EventTypeStatsAggregator"
         },
@@ -19272,17 +19301,27 @@
         },
         {
           "kind": "method",
-          "name": "resolveTierIndex",
-          "parent": "FeeSchedule"
-        },
-        {
-          "kind": "method",
           "name": "rollingNotional30d",
           "parent": "FeeSchedule"
         },
         {
           "kind": "method",
+          "name": "rollingNotionalAt",
+          "parent": "FeeSchedule"
+        },
+        {
+          "kind": "method",
+          "name": "seeTime",
+          "parent": "FeeSchedule"
+        },
+        {
+          "kind": "method",
           "name": "tierCount",
+          "parent": "FeeSchedule"
+        },
+        {
+          "kind": "method",
+          "name": "tierIndexFor",
           "parent": "FeeSchedule"
         },
         {
@@ -20038,6 +20077,11 @@
         {
           "kind": "method",
           "name": "onEvent",
+          "parent": "IAggregator"
+        },
+        {
+          "kind": "method",
+          "name": "reset",
           "parent": "IAggregator"
         },
         {
@@ -23307,6 +23351,11 @@
         },
         {
           "kind": "method",
+          "name": "reset",
+          "parent": "OHLCBinAggregator"
+        },
+        {
+          "kind": "method",
           "name": "result",
           "parent": "OHLCBinAggregator"
         },
@@ -24282,6 +24331,11 @@
         },
         {
           "kind": "method",
+          "name": "reset",
+          "parent": "PeakAggregator"
+        },
+        {
+          "kind": "method",
           "name": "result",
           "parent": "PeakAggregator"
         },
@@ -24913,6 +24967,11 @@
         {
           "kind": "method",
           "name": "onEvent",
+          "parent": "QuantileAggregator"
+        },
+        {
+          "kind": "method",
+          "name": "reset",
           "parent": "QuantileAggregator"
         },
         {
@@ -28748,6 +28807,11 @@
         {
           "kind": "method",
           "name": "onEvent",
+          "parent": "VolumeBinAggregator"
+        },
+        {
+          "kind": "method",
+          "name": "reset",
           "parent": "VolumeBinAggregator"
         },
         {
@@ -43506,6 +43570,10 @@
         },
         {
           "kind": "global",
+          "name": "__lrvx_fee_schedule_current_tier_at"
+        },
+        {
+          "kind": "global",
           "name": "__lrvx_fee_schedule_destroy"
         },
         {
@@ -46163,6 +46231,7 @@
         "lrvx_fee_schedule_clear_account_binding",
         "lrvx_fee_schedule_create",
         "lrvx_fee_schedule_current_tier",
+        "lrvx_fee_schedule_current_tier_at",
         "lrvx_fee_schedule_destroy",
         "lrvx_fee_schedule_fee_for",
         "lrvx_fee_schedule_load_profile",
@@ -46197,6 +46266,7 @@
           "__lrvx_fee_schedule_clear_account_binding",
           "__lrvx_fee_schedule_create",
           "__lrvx_fee_schedule_current_tier",
+          "__lrvx_fee_schedule_current_tier_at",
           "__lrvx_fee_schedule_destroy",
           "__lrvx_fee_schedule_fee_for",
           "__lrvx_fee_schedule_load_profile",
